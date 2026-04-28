@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kyle Luluquisin — Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ══ PRELOADER ══ -->
+  <div class="preloader" id="preloader">
+    <div class="pre-logo">LZ<span>.</span></div>
+    <div class="pre-dots">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- ══ NAVIGATION ══ -->
+  <nav id="navbar">
+    <div class="nav-wrap">
+      <a href="#home" class="nav-logo">KL<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-btn">Hire Me ✨</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ HOME ══ -->
+  <section id="home">
+    <div class="home-bg">
+      <div class="wave w1"></div>
+      <div class="wave w2"></div>
+      <div class="wave w3"></div>
+      <div class="blob-bg b1"></div>
+      <div class="blob-bg b2"></div>
+    </div>
+
+    <div class="home-grid">
+      <!-- LEFT -->
+      <div class="home-left">
+        <div class="available-tag">
+          <span class="av-icon">✦</span>
+          Available for Projects
+        </div>
+
+        <h1 class="home-h1">
+          <span class="h1-top">Hi there! I'm</span>
+          <span class="h1-name">Kyle</span>
+          <span class="h1-name h1-last">Luluquisin</span>
+        </h1>
+
+        <div class="role-line">
+          <span class="role-dash">—</span>
+          <span id="roleText" class="role-text"></span>
+        </div>
+
+        <p class="home-bio">
+          A creative and detail-driven BS Information Technology student
+          who loves turning ideas into beautiful, functional websites.
+          Currently enrolled in <strong>PHINMA Araullo University</strong>, building
+          digital experiences that feel human and intuitive.
+        </p>
+
+        <div class="tag-list">
+          <span class="htag">🌿 Web Dev</span>
+          <span class="htag">🎨 UI Design</span>
+          <span class="htag">♿ Accessibility</span>
+          <span class="htag">📱 Responsive</span>
+        </div>
+
+        <div class="home-actions">
+          <a href="#projects" class="btn-main">Explore My Work</a>
+          <a href="#contact"  class="btn-outline">Say Hello 👋</a>
+        </div>
+
+        <div class="counter-row">
+          <div class="counter">
+            <div class="c-num" data-target="3">0</div>
+            <div class="c-label">Projects</div>
+          </div>
+          <div class="c-divider"></div>
+          <div class="counter">
+            <div class="c-num" data-target="5">0</div>
+            <div class="c-label">Tech Skills</div>
+          </div>
+          <div class="c-divider"></div>
+          <div class="counter">
+            <div class="c-num" data-target="1">0</div>
+            <div class="c-label">Live Site</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="home-right">
+        <div class="hero-card">
+          <!-- Top bar like a browser -->
+          <div class="hero-bar">
+            <div class="hb-dots">
+              <span class="hb-r"></span>
+              <span class="hb-y"></span>
+              <span class="hb-g"></span>
+            </div>
+            <div class="hb-url">kyle.github.io</div>
+          </div>
+
+          <!-- Profile area -->
+          <div class="hero-body">
+            <div class="hero-photo">
+              <img src="image/profile.jpg"
+                   alt="Kyle Luluquisin"
+                   class="hero-img"
+                   onerror="this.style.display='none';document.getElementById('heroInit').style.display='flex'"/>
+              <div class="hero-init" id="heroInit">LZ</div>
+              <div class="hero-status">🟢 Online</div>
+            </div>
+            <div class="hero-info">
+              <h2 class="hi-name">Kyle Luluquisin</h2>
+              <p class="hi-role">BS Information Technology</p>
+              <p class="hi-section">📘 ITE 399</p>
+              <div class="hi-skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating stickers -->
+          <div class="sticker s1">🌸</div>
+          <div class="sticker s2">✨</div>
+          <div class="sticker s3">💻</div>
+          <div class="sticker s4">🎯</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-arrow">
+      <div class="sa-line"></div>
+      <span>↓</span>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about">
+    <div class="sec-container">
+
+      <div class="sec-head reveal">
+        <span class="sec-kicker">✦ Get to Know Me</span>
+        <h2 class="sec-title">About <em>Kyle</em></h2>
+        <p class="sec-sub">A little bit about who I am and what I do.</p>
+      </div>
+
+      <div class="about-wrap">
+
+        <!-- Bio column -->
+        <div class="about-bio reveal">
+          <div class="bio-card">
+            <div class="bio-img-wrap">
+              <img src="image/.profile.jpg"
+                   alt="Kyle Luluquisin"
+                   class="bio-img"
+                   onerror="this.style.display='none';document.getElementById('bioInit').style.display='flex'"/>
+              <div class="bio-init" id="bioInit">KL</div>
+            </div>
+            <div class="bio-meta">
+              <h3>Kyle Luluquisin</h3>
+              <p>IT Student · Philippines</p>
+              <div class="bio-tag">ITE 399</div>
+            </div>
+          </div>
+
+          <div class="bio-text">
+            <p>Hi! I'm <strong>Kyle Luluquisin</strong> — an IT student passionate about creating digital experiences that are not only functional, but genuinely beautiful and accessible.</p>
+            <p>Through <strong>ITE 399</strong>, I've developed a deep appreciation for HCI principles — I believe every click, scroll, and interaction should feel effortless for the user.</p>
+            <p>My interests span from UI design and color theory to front-end development and inclusive design. I love that sweet spot where art meets technology.</p>
+          </div>
+
+          <div class="about-info-grid">
+            <div class="aig-item">
+              <span class="aig-icon">🌏</span>
+              <div>
+                <div class="aig-label">Location</div>
+                <div class="aig-val">Philippines</div>
+              </div>
+            </div>
+            <div class="aig-item">
+              <span class="aig-icon">📧</span>
+              <div>
+                <div class="aig-label">Email</div>
+                <div class="aig-val">Kyle.luluquisin@gmail.com</div>
+              </div>
+            </div>
+            <div class="aig-item">
+              <span class="aig-icon">🔧</span>
+              <div>
+                <div class="aig-label">Tools</div>
+                <div class="aig-val">VS Code · GitHub · Figma</div>
+              </div>
+            </div>
+            <div class="aig-item">
+              <span class="aig-icon">🚀</span>
+              <div>
+                <div class="aig-label">Deploy</div>
+                <div class="aig-val">GitHub Pages · Netlify</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills column -->
+        <div class="about-skills reveal">
+          <h3 class="skills-h">Technical Skills</h3>
+
+          <div class="skill-list">
+            <div class="sl-item">
+              <div class="sl-info"><span>HTML & CSS</span><span class="sl-pct">88%</span></div>
+              <div class="sl-track"><div class="sl-fill" data-w="0.88"></div></div>
+            </div>
+            <div class="sl-item">
+              <div class="sl-info"><span>JavaScript</span><span class="sl-pct">74%</span></div>
+              <div class="sl-track"><div class="sl-fill" data-w="0.74"></div></div>
+            </div>
+            <div class="sl-item">
+              <div class="sl-info"><span>Java</span><span class="sl-pct">76%</span></div>
+              <div class="sl-track"><div class="sl-fill" data-w="0.76"></div></div>
+            </div>
+            <div class="sl-item">
+              <div class="sl-info"><span>UI/UX Design</span><span class="sl-pct">85%</span></div>
+              <div class="sl-track"><div class="sl-fill" data-w="0.85"></div></div>
+            </div>
+            <div class="sl-item">
+              <div class="sl-info"><span>Responsive Design</span><span class="sl-pct">90%</span></div>
+              <div class="sl-track"><div class="sl-fill" data-w="0.90"></div></div>
+            </div>
+          </div>
+
+          <h3 class="skills-h" style="margin-top:2.5rem">Education & Interests</h3>
+          <div class="edu-boxes">
+            <div class="edu-box">
+              <span class="eb-icon">🎓</span>
+              <div class="eb-label">Degree</div>
+              <div class="eb-val">BS Information Technology</div>
+            </div>
+            <div class="edu-box">
+              <span class="eb-icon">📚</span>
+              <div class="eb-label">Section</div>
+              <div class="eb-val">ITE 399</div>
+            </div>
+            <div class="edu-box">
+              <span class="eb-icon">🎨</span>
+              <div class="eb-label">Focus</div>
+              <div class="eb-val">UI Design & HCI</div>
+            </div>
+            <div class="edu-box">
+              <span class="eb-icon">🌿</span>
+              <div class="eb-label">Interests</div>
+              <div class="eb-val">Design & Nature</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROJECTS ══ -->
+  <section id="projects">
+    <div class="sec-container">
+
+      <div class="sec-head reveal">
+        <span class="sec-kicker">✦ My Portfolio</span>
+        <h2 class="sec-title">Featured <em>Projects</em></h2>
+        <p class="sec-sub">Work I've built with passion and purpose.</p>
+      </div>
+
+      <div class="proj-wrap">
+
+        <div class="proj-card reveal">
+          <div class="proj-img-area">
+            <div class="proj-mockup">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-body">
+                <div class="pm-lines">
+                  <div class="pm-l l1"></div>
+                  <div class="pm-l l2"></div>
+                  <div class="pm-l l3"></div>
+                  <div class="pm-l l4"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-cat">Java · GUI</span>
+            <h3 class="proj-name">School Enrollment System</h3>
+            <p class="proj-desc">A Java Swing desktop application for managing student enrollments — featuring subject registration, student profiles, enrollment status tracking, and a clean dashboard built with HCI usability principles.</p>
+            <div class="proj-tech">
+              <span>Java</span><span>Swing</span><span>JFrame</span><span>OOP</span>
+            </div>
+            <div class="proj-foot">
+              <span class="pf-live">🟢 Live</span>
+              <a href="#" class="pf-link">View Project →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal">
+          <div class="proj-img-area">
+            <div class="proj-mockup">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-body">
+                <div class="pm-lines">
+                  <div class="pm-l l1"></div>
+                  <div class="pm-l l2"></div>
+                  <div class="pm-l l3"></div>
+                  <div class="pm-l l4"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-cat">Web · HCI</span>
+            <h3 class="proj-name">Women in Tech Blog</h3>
+            <p class="proj-desc">A fully responsive blog website celebrating women in the IT field — featuring article listings, filtering, a clean reading experience, and WCAG-compliant accessibility. Designed with a warm, welcoming aesthetic.</p>
+            <div class="proj-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>WCAG</span>
+            </div>
+            <div class="proj-foot">
+              <span class="pf-live">🟢 Live</span>
+              <a href="#" class="pf-link">View Project →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal">
+          <div class="proj-img-area">
+            <div class="proj-mockup">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-body">
+                <div class="pm-lines">
+                  <div class="pm-l l1"></div>
+                  <div class="pm-l l2"></div>
+                  <div class="pm-l l3"></div>
+                  <div class="pm-l l4"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <span class="proj-cat">HCI · Design</span>
+            <h3 class="proj-name">Personal Portfolio Website</h3>
+            <p class="proj-desc">This portfolio — my ITE 399 final project. A hand-crafted personal website demonstrating HCI principles, responsive layout, and accessible design. Deployed live via GitHub Pages with a custom domain.</p>
+            <div class="proj-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span>
+            </div>
+            <div class="proj-foot">
+              <span class="pf-live">🟢 Live</span>
+              <a href="#" class="pf-link">View Project →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact">
+    <div class="sec-container">
+
+      <div class="sec-head reveal">
+        <span class="sec-kicker">✦ Let's Connect</span>
+        <h2 class="sec-title">Get in <em>Touch</em></h2>
+        <p class="sec-sub">I'd love to hear from you. Send me a message!</p>
+      </div>
+
+      <div class="contact-wrap">
+
+        <div class="contact-left reveal">
+          <p class="contact-desc">Have a project idea, a collaboration in mind, or just want to say hello? Feel free to reach out through any of the channels below — I'm always happy to connect!</p>
+
+          <div class="contact-cards">
+            <a href="mailto:kyle.luluquisin@email.com" class="cc">
+              <div class="cc-icon">✉️</div>
+              <div class="cc-body">
+                <div class="cc-label">Email</div>
+                <div class="cc-val">kyle.luluquisin@email.com</div>
+              </div>
+              <span class="cc-arrow">→</span>
+            </a>
+            <a href="https://github.com/" target="_blank" class="cc">
+              <div class="cc-icon">🐙</div>
+              <div class="cc-body">
+                <div class="cc-label">GitHub</div>
+                <div class="cc-val">github.com/kyleluluquisin</div>
+              </div>
+              <span class="cc-arrow">→</span>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="cc">
+              <div class="cc-icon">💼</div>
+              <div class="cc-body">
+                <div class="cc-label">LinkedIn</div>
+                <div class="cc-val">linkedin.com/in/kyleluluquisin</div>
+              </div>
+              <span class="cc-arrow">→</span>
+            </a>
+            <a href="#" class="cc">
+              <div class="cc-icon">🌐</div>
+              <div class="cc-body">
+                <div class="cc-label">Website</div>
+                <div class="cc-val">www.kyleluluquisin.com</div>
+              </div>
+              <span class="cc-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="cf-row">
+            <div class="cf-field">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Maria" required/>
+            </div>
+            <div class="cf-field">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Santos" required/>
+            </div>
+          </div>
+          <div class="cf-field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="maria@email.com" required/>
+          </div>
+          <div class="cf-field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What's this about?" required/>
+          </div>
+          <div class="cf-field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me more..." required></textarea>
+          </div>
+          <button type="submit" class="btn-main form-submit" id="submitBtn">
+            Send Message ✉️
+          </button>
+          <div class="cf-success" id="formSuccess">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
